@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>you can contact me through the following adresses</h1>
+    <a href="#email">#email:  </a> abduljewadedres@gmail.com <br>
+    <a href="#mobile">#mobile:  </a>+(251) 9 963 553 93 <br>
+   <a href="#tg">#telegram:  </a> username:@Abdi83o
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>supermarket site</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Supermarket - Fresh & Fast Delivery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Using a free icon library for simplicity -->
+    <link rel="stylesheet" href=supermarket.css>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <div class="logo" >
+                <a href="index.html">My Supermarket</a>
+            </div>
+            <nav class="main-nav">   
+             <nav>
+            <ul>
+                <li><a href="about.html">about</a></li>
+                <li><a href="feedback.html">feedback</a></li>
+                <li><a href="contact.html">contact</a></li>
+                <li><a href="adress.html">adress</a></li>
+                <li><a href="image.html">images</a></li>
+            </ul>
+        </nav>
+                    <li class="cart-icon">
+                        <a href="#cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span id="cart-count" class="cart-badge">0.01</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero-section">
+            <div class="container hero-content">
+                <h3>WELCOME TO OUR SHOPPING SITE</h3>
+                <h1>Fresh fruits, Delivered to Your Door!</h1>
+                <p>Quality products at unbeatable prices.</p>
+                <a href="#products" class="btn">Shop Now</a>
+            </div>
+        </section>
+        <section id="products" class="products-section container">
+            <h2>Our Products</h2>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-name="Fresh Apples" data-price="2.50">
+                    <img style="width:85px;height: 85px;" src="istockphoto-187420397-612x612.jpg"
+                    <h1><b>Fresh Apples</b></h1>
+                    <p class="price">185.00 etb/ kg</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card" data-name="Organic Bananas" data-price="1.80">
+                    <img style="width: 85px;height: 85px;" src="download.avif">
+                    <h3>Organic Bananas</h3>
+                    <p class="price">$1.80 / kg</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <!-- Product 3 -->
+                                 <div class="product-card" data-name="Whole Wheat Bread" data-price="3.20">
+                    <img style="width: 85px;height: 85px;" src="download.webp" alt="Whole Wheat Bread">
+                    <h3>Whole Wheat Bread</h3>
+                    <p class="price">$3.20 / loaf</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-name="Fresh Milk" data-price="4.00">
+                    <img style="width: 85px;height: 85px;" src="milk.webp" alt="Fresh Milk">
+                    <h3>Fresh Milk</h3>
+                    <p class="price">$4.00 / gallon</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <!-- Add more products here if you like! -->
+            </div>
+        </section>
+        <section id="cart" class="cart-summary container">
+            <h2>Your Shopping Cart</h2>
+            <ul id="cart-items">
+                <!-- Cart items will be displayed here by JavaScript -->
+                <li class="empty-cart-message">Your cart is empty.</li>
+            </ul>
+            <p class="cart-total">Total: <span id="cart-total-amount">$0.00</span></p>
+            <button class="btn checkout-btn">Proceed to Checkout</button>
+        </section>
+        <section id="about" class="about-section container">
+            <h2>About My Supermarket</h2>
+            <p>At MySupermarket, we are committed to providing the freshest, highest quality groceries to your doorstep. We believe in healthy eating, sustainable sourcing, and convenient shopping for everyone.</p>
+            <p>Our mission is to make fruits shopping easy, affordable, and enjoyable for our community. We hand-pick every item to ensure you get nothing but the best.</p>
+        </section>
+        <section id="contact" class="contact-section container">
+            <h2>Contact Us</h2>
+            <p>Have questions or feedback? if there put it in the feedback area. We'd love to hear from you!</p>
+            <p>Email: <a href="abduljewadedres@gmail.com">abduljewadedres@gmail.com</a></p>
+            <p>Phone: +251 (996) 35-539-3</p>
+            <p>Address: 123 Fresh Food Lane, Cityville, State 12345</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 My Supermarket. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+
+</body>
+</html>
